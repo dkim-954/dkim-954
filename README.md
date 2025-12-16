@@ -1,16 +1,42 @@
-## Hi there 👋
+## Hi there I'm Dee 👋
 
-<!--
-**dkim-954/dkim-954** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechatronics Engineering Graduate | Robotics & Autonomous Systems
 
-Here are some ideas to get you started:
+I'm a mechatronics engineer passionate about building intelligent autonomous systems. My work focuses on control systems, computer vision, and real-time embedded applications for robotics platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔧 Technical Skills
+Languages: C++ • C • Python • MATLAB
+Robotics: ROS/ROS2 • PX4/MAVLink • Gazebo • RViz
+Computer Vision: OpenCV • YOLO
+Tools: Git • Docker • Linux • Arduino • SolidWorks
+
+🚀 Featured Projects
+
+🤝 Human-Drone Physical Interaction
+Designed force detection algorithms and custom PX4 control modes for safe human-drone physical collaboration. Conducted systematic simulations in MATLAB/Simulink and experimental validation using Vicon motion capture.
+Tech Stack: PX4, MATLAB/Simulink, Vicon, C++
+
+🏗️ Autonomous Drone Tower Inspection
+Developed computer vision-guided autonomous inspection system for infrastructure monitoring with waypoint navigation and object detection in Gazebo simulation.
+Tech Stack: ROS2, Gazebo, OpenCV, YOLO, PX4/MAVLink, Python
+
+🧠 ML-Driven Adaptive Rehabilitation Model
+Built a hybrid fuzzy-logic and multi-armed bandit reinforcement learning system for personalized patient rehabilitation interventions during my Masters research.
+Tech Stack: Python, scikit-learn, Azure ML, C#
+
+🎓 Education
+Masters in Mechatronics Engineering
+University of Auckland (2016-2022)
+Thesis:  ML-Driven Adaptive Rehabilitation Model
+Honors Dissertation: Physical Human-Drone Interaction with Admittance Control
+
+
+📫 Get in Touch
+
+Email: kimd.psn@gmail.com
+LinkedIn: linkedin.com/in/your-profile
+Location: Auckland, New Zealand
+
+
+Currently seeking entry-level robotics & mechatronics engineering opportunities. 
+
